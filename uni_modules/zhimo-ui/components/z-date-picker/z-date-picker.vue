@@ -279,8 +279,10 @@ function inSelected(ds){
 }
 function isRangeEdge(ds){
   const v = valueState.value
-  if(props.mode !== 'range' || v.length < 2) return false
-  return v[0] === ds || v[1] === ds
+  if(props.mode !== 'range' || v.length < 1) return false
+  if(v[0] === ds) return true
+  if(v.length >= 2 && v[1] === ds) return true
+  return false
 }
 
 function inRangeMid(ds){
