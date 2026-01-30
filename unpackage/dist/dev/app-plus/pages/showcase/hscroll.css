@@ -1,0 +1,239 @@
+
+[data-v-373f04d2]::-webkit-scrollbar {
+  width: 0 !important;
+  height: 0 !important;
+  color: transparent !important;
+  display: none;
+}
+.z-hscroll[data-v-373f04d2],
+.z-hscroll__view[data-v-373f04d2] {
+
+  display: flex;
+  flex-shrink: 0;
+
+  flex-direction: row;
+}
+.z-hscroll__wrap[data-v-373f04d2] {
+
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+
+
+
+
+  flex-direction: column;
+}
+.z-hscroll[data-v-373f04d2] {
+  flex-direction: column;
+  align-items: stretch;
+
+  align-content: flex-start;
+  width: 100%;
+}
+.z-hscroll__bar-wrap[data-v-373f04d2] {
+
+  display: flex;
+
+  flex-direction: row;
+  justify-content: center;
+}
+.z-hscroll__bar[data-v-373f04d2] {
+  position: relative;
+  overflow: hidden;
+
+  transform: translateZ(0);
+}
+.z-hscroll__radius[data-v-373f04d2] {
+  border-radius: 100px;
+}
+.z-hscroll__indicator[data-v-373f04d2] {
+  position: absolute;
+  left: 0;
+  top: 0;
+
+  transition: all 0.1s linear;
+}
+
+/* 不传 scrollBarColor 时用主题色（你们自己项目可定义这个变量） */
+.z-hscroll__indicator-default[data-v-373f04d2] {
+  background-color: var(--zui-color-primary, #465cff) !important;
+}
+
+
+/* 统一间距变量（让 UI 更一致） */
+:root{
+  --z-demo-gap: 0.75rem;
+  --z-demo-gap-sm: 0.5rem;
+  --z-demo-radius: 0.625rem;
+  --z-demo-muted: #7f7f7f;
+  --z-demo-text: #222;
+}
+.z-demo { width: 100%;
+}
+
+/* Header 更精致一点，但不花哨 */
+.z-demo__hd{
+  padding: 0.875rem 1rem 0.6875rem;
+}
+.z-demo__title{
+  display:flex;
+  align-items:center;
+}
+.z-demo__title-text{
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--z-demo-text);
+  letter-spacing: 0.01563rem;
+}
+.z-demo__logo{
+  width: 1.0625rem;
+  height: 1.0625rem;
+  margin-left: 0.375rem;
+  opacity: .9;
+}
+.z-demo__desc{
+  margin-top: 0.3125rem;
+  font-size: 0.8125rem;
+  color: var(--z-demo-muted);
+  line-height: 1.5;
+}
+.z-demo__bd{
+  padding: 0 1rem 1rem;
+}
+
+/* section header */
+.z-section{ margin-top: 0.5625rem;
+}
+.z-section__hd{
+  display:flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 0.5625rem 0 0.375rem;
+}
+.z-section__title{
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--z-demo-text);
+}
+.z-section__sub{
+  font-size: 0.75rem;
+  color: var(--z-demo-muted);
+}
+
+/* ---------- A: card rail ---------- */
+.z-rail{
+  display: inline-flex;
+  flex-direction: row;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  padding: 0.0625rem 0; /* 让阴影不被裁切 */
+}
+.z-card{
+  flex-shrink: 0;
+  width: 7.5rem;
+  border-radius: var(--z-demo-radius);
+  padding: 0.5625rem 0.5625rem 0.5rem;
+  margin-right: var(--z-demo-gap-sm);
+  background: #fff;
+  /* 轻阴影（不指定颜色，保持自然） */
+  box-shadow: 0 0.25rem 0.75rem rgba(0,0,0,.06);
+}
+.z-card:last-child{ margin-right: 0;
+}
+.z-card__top{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+}
+.z-card__img{
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  background: rgba(0,0,0,.03);
+}
+.z-card__title{
+  margin-top: 0.4375rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--z-demo-text);
+}
+.z-card__meta{
+  margin-top: 0.1875rem;
+  font-size: 0.75rem;
+  color: var(--z-demo-muted);
+}
+
+/* pill tag */
+.z-pill{
+  padding: 0.1875rem 0.375rem;
+  border-radius: 999px;
+  background: rgba(0,0,0,.06);
+}
+.z-pill__text{ font-size: 0.625rem; font-weight: 700;
+}
+.t-blue{ background: rgba(70,92,255,.12);
+}
+.t-blue .z-pill__text{ color: #465cff;
+}
+.t-red{ background: rgba(255,77,79,.12);
+}
+.t-red .z-pill__text{ color: #ff4d4f;
+}
+.t-amber{ background: rgba(250,173,20,.14);
+}
+.t-amber .z-pill__text{ color: #faad14;
+}
+.t-green{ background: rgba(82,196,26,.14);
+}
+.t-green .z-pill__text{ color: #52c41a;
+}
+.t-purple{ background: rgba(114,46,209,.12);
+}
+.t-purple .z-pill__text{ color: #722ed1;
+}
+
+/* ---------- B: entry pages ---------- */
+.z-pages{ display:flex; flex-direction: row; flex-wrap: nowrap;
+}
+.z-page{ flex-shrink: 0; width: 100%;
+}
+
+/* 行：保证在一页内 5 列均分且间距一致 */
+.z-grid-row{
+  width: 100%;
+  display:flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.z-mtop{ margin-top: 0.5625rem;
+}
+.z-entry{
+  width: 18.2%; /* 5 列留出间距，视觉更紧凑 */
+  display:flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+}
+.z-entry__icon{
+  width: 2.875rem;
+  height: 2.875rem;
+  border-radius: 0.6875rem;
+  background: rgba(0,0,0,.04);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.z-entry__img{
+  width: 1.6875rem;
+  height: 1.6875rem;
+  opacity: .95;
+}
+.z-entry__text{
+  margin-top: 0.3125rem;
+  font-size: 0.75rem;
+  color: #666;
+  white-space: nowrap;
+}

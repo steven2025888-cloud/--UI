@@ -1,0 +1,98 @@
+:root {
+  --zm-primary:#465CFF;
+  --zm-success:#09BE4F;
+  --zm-warning:#FFB703;
+  --zm-danger:#FF2B2B;
+  --zm-purple:#6831FF;
+	  
+  --zm-text: #1f2329;
+  --zm-text-2: #4e5969;
+  --zm-bg: #ffffff;
+  --zm-bg-2: #f7f8fa;
+
+  --zm-radius-sm: 6rpx;
+  --zm-radius-md: 12rpx;
+  --zm-radius-lg: 18rpx;
+
+  --zm-space-1: 8rpx;
+  --zm-space-2: 16rpx;
+  --zm-space-3: 24rpx;
+
+  --zm-font-sm: 24rpx;
+  --zm-font-md: 28rpx;
+  --zm-font-lg: 32rpx;
+
+  --zm-border: rgba(0,0,0,0.08);
+  --zm-bg-hover: rgba(0,0,0,.2);
+  
+  
+  --zm-indigo:#3D5AFE;
+    --zm-cyan:#00D4FF;
+    --zm-teal:#12B5A6;
+    --zm-lime:#8BD300;
+    --zm-orange:#FF7A00;
+    --zm-pink:#FF3D8D;
+    --zm-violet:#8A3FFC;
+    --zm-grape:#5B2EFF;
+    --zm-brown:#8B5E34;
+  
+    /* === Neutral Scale (0~900) === */
+    --zm-n0:#FFFFFF;
+    --zm-n50:#FAFBFC;
+    --zm-n100:#F4F6F8;
+    --zm-n200:#E8EDF2;
+    --zm-n300:#D9E0E7;
+    --zm-n400:#B8C4D0;
+    --zm-n500:#8A99A8;
+    --zm-n600:#5D6B78;
+    --zm-n700:#3D4852;
+    --zm-n800:#232B33;
+    --zm-n900:#101418;
+  
+    /* === Text (语义化) === */
+    --zm-text:var(--zm-n900);
+    --zm-text-2:var(--zm-n700);
+    --zm-text-3:var(--zm-n600);
+    --zm-text-inverse:#FFFFFF;
+  
+    /* === Background / Surface === */
+    --zm-bg:var(--zm-n0);
+    --zm-surface:var(--zm-n50);
+    --zm-surface-2:var(--zm-n100);
+    --zm-elevated:#FFFFFF;
+  
+    /* === Border / Divider === */
+    --zm-border:rgba(16,20,24,.08);
+    --zm-border-strong:rgba(16,20,24,.16);
+    --zm-divider:rgba(16,20,24,.06);
+  
+    /* === Overlay === */
+    --zm-mask-10:rgba(0,0,0,.10);
+    --zm-mask-20:rgba(0,0,0,.20);
+    --zm-mask-40:rgba(0,0,0,.40);
+    --zm-mask-60:rgba(0,0,0,.60);
+  
+    /* === Radii / Space（你后续组件都能直接用） === */
+    --zm-radius-sm: 6rpx;
+    --zm-radius-md: 12rpx;
+    --zm-radius-lg: 18rpx;
+  
+    --zm-space-1: 8rpx;
+    --zm-space-2: 16rpx;
+    --zm-space-3: 24rpx;
+}
+
+.dark{
+  --zm-text:#E9EEF5;
+  --zm-text-2:#B7C2CE;
+  --zm-text-3:#93A2B2;
+
+  --zm-bg:#0F1318;
+  --zm-surface:#151B22;
+  --zm-surface-2:#1B2330;
+  --zm-elevated:#151B22;
+
+  --zm-border:rgba(233,238,245,.10);
+  --zm-border-strong:rgba(233,238,245,.18);
+  --zm-divider:rgba(233,238,245,.08);
+}

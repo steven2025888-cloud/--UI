@@ -1,0 +1,270 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+/* —— 商城“小而美”订单卡片 —— */
+.z-oc[data-v-25888b98] {
+  border-radius: 0.5625rem;
+  background: #fff;
+  overflow: hidden;
+  box-sizing: border-box;
+  box-shadow: none;
+}
+.z-oc.is-outlined[data-v-25888b98] {
+  border: 1px solid rgba(17, 24, 39, 0.06);
+}
+.z-oc.is-soft[data-v-25888b98] {
+  background: #fafafa;
+}
+
+/* 紧凑：更像商城列表 */
+.z-oc.is-dense .z-oc__hd[data-v-25888b98] {
+  padding: 0.5625rem 0.5625rem 0.3125rem;
+}
+.z-oc.is-dense .z-oc__sub[data-v-25888b98] {
+  padding: 0 0.5625rem 0.3125rem;
+}
+.z-oc.is-dense .z-oc__bd[data-v-25888b98] {
+  padding: 0.25rem 0.5625rem;
+}
+.z-oc.is-dense .z-oc__ft[data-v-25888b98] {
+  padding: 0.375rem 0.5625rem 0.5rem;
+}
+
+/* Header：全居中对齐 */
+.z-oc__hd[data-v-25888b98] {
+  padding: 0.625rem 0.625rem 0.375rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.375rem;
+}
+.z-oc__hd-left[data-v-25888b98] {
+  display: flex;
+  align-items: center;
+  gap: 0.3125rem;
+  min-width: 0;
+}
+
+/* ✅ 胶囊标签：一定能显示（你传了 tagBg/tagColor 就完全按你传的） */
+.z-oc__tag[data-v-25888b98] {
+  padding: 0.25rem 0.3125rem;
+  border-radius: 0.15625rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+.z-oc__tagtext[data-v-25888b98] {
+  font-size: 0.625rem;
+  line-height: 0.6875rem;
+  /* ✅ 统一 line-height 防止不居中 */
+  font-weight: 650;
+}
+.z-oc__title[data-v-25888b98] {
+  font-size: 0.8125rem;
+  line-height: 0.9375rem;
+  font-weight: 650;
+  color: rgba(17, 24, 39, 0.92);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.z-oc__hd-right[data-v-25888b98] {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0.1875rem;
+}
+.z-oc__status[data-v-25888b98] {
+  font-size: 0.6875rem;
+  line-height: 0.75rem;
+  /* ✅ 统一 line-height 防止飘 */
+  font-weight: 600;
+}
+.z-oc__amount[data-v-25888b98] {
+  font-size: 0.8125rem;
+  line-height: 0.875rem;
+  font-weight: 700;
+  color: rgba(17, 24, 39, 0.92);
+}
+.z-oc__sub[data-v-25888b98] {
+  padding: 0 0.625rem 0.375rem;
+}
+.z-oc__subtext[data-v-25888b98] {
+  font-size: 0.6875rem;
+  line-height: 0.75rem;
+  color: rgba(17, 24, 39, 0.55);
+}
+.z-oc__line[data-v-25888b98] {
+  height: 1px;
+  background: rgba(17, 24, 39, 0.06);
+  transform: scaleY(0.5);
+  transform-origin: 0 0;
+}
+
+/* Rows：全居中 + 小字体 */
+.z-oc__bd[data-v-25888b98] {
+  padding: 0.375rem 0.625rem;
+}
+.z-oc__row[data-v-25888b98] {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.375rem 0;
+  gap: 0.375rem;
+}
+.z-oc__row-left[data-v-25888b98] {
+  display: flex;
+  align-items: center;
+  gap: 0.3125rem;
+  min-width: 0;
+  flex: 0 0 auto;
+}
+.z-oc__icon[data-v-25888b98] {
+  width: 0.9375rem;
+  height: 0.9375rem;
+  opacity: 0.92;
+}
+.z-oc__label[data-v-25888b98] {
+  font-size: 0.6875rem;
+  line-height: 0.75rem;
+  color: rgba(17, 24, 39, 0.6);
+}
+.z-oc__value[data-v-25888b98] {
+  flex: 1;
+  min-width: 0;
+  text-align: right;
+  font-size: 0.71875rem;
+  line-height: 0.8125rem;
+  color: rgba(17, 24, 39, 0.92);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.z-oc__value.is-muted[data-v-25888b98] {
+  color: rgba(17, 24, 39, 0.55);
+}
+.z-oc__value.is-emph[data-v-25888b98] {
+  color: #111827;
+  font-weight: 650;
+}
+.z-oc__rowline[data-v-25888b98] {
+  position: absolute;
+  bottom: 0;
+  height: 1px;
+  background: rgba(17, 24, 39, 0.06);
+  transform: scaleY(0.5);
+  transform-origin: 0 100%;
+}
+
+/* Actions：按压态整块覆盖 + 圆角不漏 */
+.z-oc__ft[data-v-25888b98] {
+  padding: 0.4375rem 0.625rem 0.5625rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.375rem;
+}
+.z-oc__btn[data-v-25888b98] {
+  height: 1.9375rem;
+  min-width: 4.125rem;
+  padding: 0 0.5625rem;
+  border-radius: 0.375rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background: transparent;
+  overflow: hidden;
+  /* ✅ hover 背景覆盖且不漏圆角 */
+}
+.z-oc__btn.is-press[data-v-25888b98] {
+  background: rgba(17, 24, 39, 0.05);
+}
+.z-oc__btntext[data-v-25888b98] {
+  font-size: 0.71875rem;
+  line-height: 0.75rem;
+  font-weight: 600;
+}
+
+/* 三种按钮（大众命名） */
+.z-oc__btn.is-ghost[data-v-25888b98] {
+  border: 1px solid rgba(17, 24, 39, 0.1);
+}
+.z-oc__btn.is-ghost .z-oc__btntext[data-v-25888b98] {
+  color: rgba(17, 24, 39, 0.86);
+}
+.z-oc__btn.is-primary[data-v-25888b98] {
+  background: rgba(79, 70, 229, 0.1);
+  border: 1px solid rgba(79, 70, 229, 0.18);
+}
+.z-oc__btn.is-primary .z-oc__btntext[data-v-25888b98] {
+  color: #4F46E5;
+}
+.z-oc__btn.is-danger[data-v-25888b98] {
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.18);
+}
+.z-oc__btn.is-danger .z-oc__btntext[data-v-25888b98] {
+  color: #EF4444;
+}
+.z-oc__btn.is-disabled[data-v-25888b98] {
+  opacity: 0.45;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.page[data-v-cfc515f6] {
+  padding: 0.5625rem;
+  background: #f6f7fb;
+  min-height: 100vh;
+}
+.gap[data-v-cfc515f6] {
+  height: 0.4375rem;
+}

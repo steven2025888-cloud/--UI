@@ -1,0 +1,67 @@
+
+.z-row[data-v-7f3448fb] {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+.z-col[data-v-c6cdcc8e] {
+  box-sizing: border-box;
+}
+
+
+.page[data-v-78dc7886]{
+  padding: 0.875rem;
+}
+.head[data-v-78dc7886]{
+  margin-bottom: 0.875rem;
+}
+.title[data-v-78dc7886]{
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111;
+}
+.sub[data-v-78dc7886]{
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: #666;
+}
+.sec[data-v-78dc7886]{
+  margin-top: 0.8125rem;
+}
+.sec-title[data-v-78dc7886]{
+  display:block;
+  margin-bottom: 0.4375rem;
+  font-size: 0.8125rem;
+  color:#222;
+  font-weight: 600;
+}
+.z-col__item[data-v-78dc7886]{
+  height: 2.75rem;
+  border-radius: 0.4375rem;
+}
+.txt[data-v-78dc7886]{
+  color:#fff;
+  font-size: 0.6875rem;
+  padding-left: 0.5625rem;
+  line-height: 2.75rem;
+}
+.tips[data-v-78dc7886]{
+  margin-top: 0.375rem;
+}
+.tip[data-v-78dc7886]{
+  font-size: 0.6875rem;
+  color:#777;
+}
+.z-c__a[data-v-78dc7886]{ background:#1f2937;
+}
+.z-c__b[data-v-78dc7886]{ background:#0ea5e9;
+}
+.z-c__c[data-v-78dc7886]{ background:#22c55e;
+}
+.z-c__d[data-v-78dc7886]{ background:#a855f7;
+}
+.z-color__black[data-v-78dc7886]{ background:#111;
+}
+.z-color__yellow[data-v-78dc7886]{ background:#facc15;
+}

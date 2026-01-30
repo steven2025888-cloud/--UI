@@ -1,0 +1,23 @@
+{
+  "id": "zhimo-ui",
+  "displayName": "织梦UI",
+  "version": "1.0.0",
+  "description": "Zhimo UI components for uni-app (Vue3) - uni_modules.",
+  "keywords": ["uni-app", "vue3", "ui", "component", "zhimo"],
+  "repository": "",
+  "engines": { "HBuilderX": "^3.0.0" },
+  "uni_modules": {
+    "dependencies": [],
+    "encrypt": [],
+    "platforms": {
+      "app": {},
+      "h5": {},
+      "mp-weixin": {},
+      "mp-alipay": {},
+      "mp-baidu": {},
+      "mp-toutiao": {},
+      "mp-qq": {},
+      "mp-kuaishou": {}
+    }
+  }
+}

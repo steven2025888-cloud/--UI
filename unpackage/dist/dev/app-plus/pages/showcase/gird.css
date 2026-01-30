@@ -1,0 +1,290 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.z-title[data-v-c4c962dc] {
+  width: 100%;
+  box-sizing: border-box;
+}
+.z-title__row[data-v-c4c962dc] {
+  display: flex;
+  align-items: center;
+}
+.z-title__left[data-v-c4c962dc],
+.z-title__right[data-v-c4c962dc] {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+}
+.z-title__left[data-v-c4c962dc] {
+  margin-right: 0.4375rem;
+}
+.z-title__right[data-v-c4c962dc] {
+  margin-left: 0.4375rem;
+}
+.z-title__main[data-v-c4c962dc] {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.z-title__headline[data-v-c4c962dc] {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.z-title__line[data-v-c4c962dc] {
+  flex: 0 0 auto;
+}
+
+/* 关键：titlewrap 承担“可压缩空间”，after紧跟标题 */
+.z-title__titlewrap[data-v-c4c962dc] {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+.z-title__text[data-v-c4c962dc] {
+  /* 关键：不再 flex:1 grow，避免把 after 顶到最右 */
+  flex: 0 1 auto;
+  min-width: 0;
+  line-height: 1.22;
+}
+.z-title__after[data-v-c4c962dc] {
+  flex: 0 0 auto;
+  margin-left: 0.3125rem;
+  display: flex;
+  align-items: center;
+}
+.z-title__desc[data-v-c4c962dc] {
+  margin-top: 0.25rem;
+  line-height: 1.25;
+}
+.z-title__divider[data-v-c4c962dc] {
+  width: 100%;
+}
+.is-ellipsis[data-v-c4c962dc] {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.z-title--hover[data-v-c4c962dc] {
+  opacity: 0.92;
+}
+.is-compact .z-title__desc[data-v-c4c962dc] {
+  margin-top: 0.1875rem;
+}
+
+.z-grid-item[data-v-62290d2b] {
+
+  height: 100%;
+  display: flex;
+  box-sizing: border-box;
+  flex-shrink: 0;
+
+  flex-direction: column;
+}
+.z-grid-item__box[data-v-62290d2b] {
+
+  display: flex;
+  width: 100%;
+
+  position: relative;
+  flex: 1;
+  flex-direction: column;
+
+  box-sizing: border-box;
+}
+.is-border[data-v-62290d2b] {
+  position: relative;
+
+
+
+
+
+
+
+  z-index: 0;
+  border-bottom: 0;
+  border-right: 0;
+}
+.is-border[data-v-62290d2b]::before {
+  content: " ";
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 1px;
+  bottom: 0;
+  border-right: 1px solid var(--z-color-border, #EEEEEE);
+  transform-origin: 100% 0;
+  transform: scaleX(0.5);
+}
+.is-border[data-v-62290d2b]::after {
+  content: " ";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  height: 1px;
+  border-bottom: 1px solid var(--z-color-border, #EEEEEE);
+  transform-origin: 0 100%;
+  transform: scaleY(0.5);
+}
+.is-highlight[data-v-62290d2b]:active {
+
+
+
+
+  background-color: var(--z-color-hover, rgba(0, 0, 0, 0.18)) !important;
+}
+
+
+.z-grid__wrap[data-v-bb5d1c6f] {
+
+  width: 100%;
+  display: flex;
+  box-sizing: border-box;
+
+
+
+
+  flex-direction: column;
+
+
+  transition: opacity .2s ease-in-out;
+}
+.is-hidden[data-v-bb5d1c6f] { opacity: 0;
+}
+.is-show[data-v-bb5d1c6f] { opacity: 1 !important;
+}
+.z-grid[data-v-bb5d1c6f] {
+
+  display: flex;
+  width: 100%;
+
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.is-border[data-v-bb5d1c6f] {
+  position: relative;
+
+
+
+
+
+
+
+  z-index: 1;
+  border-left: 0;
+}
+.is-border[data-v-bb5d1c6f]::before {
+  content: ' ';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 1px;
+  border-top: 1px solid var(--z-color-border, #EEEEEE);
+  transform-origin: 0 0;
+  transform: scaleY(0.5);
+  z-index: 1;
+}
+.is-border[data-v-bb5d1c6f]::after {
+  content: ' ';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  border-left: 1px solid var(--z-color-border, #EEEEEE);
+  transform-origin: 0 0;
+  transform: scaleX(0.5);
+}
+
+
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.page[data-v-e8ab844e] {
+  padding: 0.75rem;
+}
+.block[data-v-e8ab844e] {
+  margin-top: 0.5625rem;
+  border-radius: 0.625rem;
+  background: #f7f7fb;
+  padding: 0.375rem;
+}
+
+/* 右上角小标 */
+.hint[data-v-e8ab844e] {
+  font-size: 0.6875rem;
+  padding: 0.1875rem 0.375rem;
+  border-radius: 31.21875rem;
+  background: rgba(99, 102, 241, 0.12);
+  color: #4f46e5;
+}
+.cell[data-v-e8ab844e] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  flex: 1;
+}
+.pad[data-v-e8ab844e] {
+  padding: 1.125rem 0;
+}
+.icon[data-v-e8ab844e] {
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 0.4375rem;
+}
+.icon2[data-v-e8ab844e] {
+  width: 2rem;
+  height: 2rem;
+  margin-bottom: 0.4375rem;
+}
+.label[data-v-e8ab844e] {
+  font-size: 0.875rem;
+  color: #111827;
+}

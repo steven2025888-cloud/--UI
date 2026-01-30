@@ -1,0 +1,109 @@
+
+/* 默认：系统数字更清爽 + 统一对齐（tabular-nums） */
+.ui-number[data-v-d0a0687a] {
+  line-height: 1.1;
+}
+
+/**
+ * 说明：
+ * - 移动端字体可用性不一致，所以采用“字体栈”写法：命中则更漂亮，不命中就回落系统字体。
+ * - 你也可以通过 props.family 指定你自己的字体（比如你打包进来的字体）。
+ */
+
+/* 系统风格（默认） */
+.ui-number--system[data-v-d0a0687a] {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, "Noto Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* 等宽：更适合计数、金额、时间这种需要对齐的数字 */
+.ui-number--mono[data-v-d0a0687a] {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Roboto Mono", "Noto Sans Mono", monospace;
+}
+
+/* 紧凑：更像“仪表盘/看板” */
+.ui-number--condensed[data-v-d0a0687a] {
+  font-family: "DIN Condensed", "DIN Alternate", "Avenir Next Condensed", "Roboto Condensed",
+    "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* 圆润：更偏“UI 小卡片” */
+.ui-number--rounded[data-v-d0a0687a] {
+  font-family: "SF Pro Rounded", "Avenir Next", "Nunito", "Quicksand",
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* 衬线：偏“数据报告/杂志风” */
+.ui-number--serif[data-v-d0a0687a] {
+  font-family: ui-serif, "Georgia", "Times New Roman", "Noto Serif", "Source Serif 4",
+    "Songti SC", "STSong", serif;
+}
+
+
+.page[data-v-2eb27416] {
+  padding: 0.75rem;
+  background: #f6f7fb;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.header[data-v-2eb27416] {
+  margin-bottom: 0.5625rem;
+}
+.title[data-v-2eb27416] {
+  font-size: 1.125rem;
+  font-weight: 800;
+  letter-spacing: 0.0125rem;
+}
+.desc[data-v-2eb27416] {
+  margin-top: 0.3125rem;
+  font-size: 0.8125rem;
+  color: #666;
+  line-height: 1.7;
+}
+.grid[data-v-2eb27416] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5625rem;
+}
+.card[data-v-2eb27416] {
+  background: #fff;
+  border-radius: 0.5625rem;
+  padding: 0.625rem;
+  width: calc(50% - 0.28125rem);
+  box-sizing: border-box;
+}
+.wide[data-v-2eb27416] {
+  width: 100%;
+  margin-top: 0.5625rem;
+}
+.label[data-v-2eb27416] {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 0.4375rem;
+}
+.sub[data-v-2eb27416] {
+  margin-top: 0.3125rem;
+  font-size: 0.6875rem;
+  color: #888;
+}
+.row[data-v-2eb27416] {
+  padding: 0.25rem 0 0.125rem;
+}
+.codebox[data-v-2eb27416] {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background: #f2f4f8;
+  border-radius: 0.4375rem;
+}
+.code[data-v-2eb27416] {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Roboto Mono", "Noto Sans Mono", monospace;
+  font-size: 0.6875rem;
+  color: #333;
+  line-height: 1.8;
+  font-variant-numeric: tabular-nums;
+}

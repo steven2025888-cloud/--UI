@@ -1,0 +1,156 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://doc.dcloud.net.cn/uni-app-x/collocation/pagesjson.html
+		{
+			"path": "pages/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/showcase/layout",
+			"style": {
+				"navigationBarTitleText": "栅格布局"
+			}
+		},
+		{
+			"path": "pages/showcase/gird",
+			"style": {
+				"navigationBarTitleText": "宫格"
+			}
+		},
+		{
+			"path": "pages/showcase/panel",
+			"style": {
+				"navigationBarTitleText": "面板"
+			}
+		},
+		{
+			"path": "pages/showcase/order_panels",
+			"style": {
+				"navigationBarTitleText": "订单"
+			}
+		},
+		{
+			"path": "pages/showcase/list",
+			"style": {
+				"navigationBarTitleText": "列表"
+			}
+		},
+		{
+			"path": "pages/showcase/card",
+			"style": {
+				"navigationBarTitleText": "卡片"
+			}
+		},
+		{
+			"path": "pages/showcase/hscroll",
+			"style": {
+				"navigationBarTitleText": "滑动组件"
+			}
+		},
+		{
+			"path": "pages/showcase/dragdeck",
+			"style": {
+				"navigationBarTitleText": "移动组件"
+			}
+		},
+		{
+			"path": "pages/showcase/banner-curve",
+			"style": {
+				"navigationBarTitleText": "半圆banner"
+			}
+		},
+		{
+			"path": "pages/showcase/spacer",
+			"style": {
+				"navigationBarTitleText": "上下间距"
+			}
+		},
+		{
+			"path": "pages/showcase/bg-image",
+			"style": {
+				"navigationBarTitleText": "背景图"
+			}
+		},
+		{
+			"path": "pages/showcase/title",
+			"style": {
+				"navigationBarTitleText": "标题栏"
+			}
+		},
+		{
+			"path": "pages/default/color",
+			"style": {
+				"navigationBarTitleText": "颜色"
+			}
+		},
+		{
+			"path": "pages/default/number",
+			"style": {
+				"navigationBarTitleText": "数字"
+			}
+		},
+		{
+			"path": "pages/default/text",
+			"style": {
+				"navigationBarTitleText": "文本"
+			}
+		},
+		{
+			"path": "pages/default/icon",
+			"style": {
+				"navigationBarTitleText": "图标"
+			}
+		},
+		{
+			"path": "pages/default/footer",
+			"style": {
+				"navigationBarTitleText": "页脚"
+			}
+		},
+		{
+			"path": "pages/default/transition",
+			"style": {
+				"navigationBarTitleText": "动画"
+			}
+		},
+		{
+			"path": "pages/default/css",
+			"style": {
+				"navigationBarTitleText": "css"
+			}
+		},
+		{
+			"path": "pages/form/date-picker",
+			"style": {
+				"navigationBarTitleText": "日期选择"
+			}
+		},
+		{
+			"path": "pages/form/z-cascader",
+			"style": {
+				"navigationBarTitleText": "级联选择"
+			}
+		},
+		{
+			"path": "pages/showcase/button",
+			"style": {
+				"navigationBarTitleText": "栅格布局"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "织梦AI",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^z-(.*)": "@/uni_modules/zhimo-ui/components/z-$1/z-$1.vue"
+		}
+	},
+
+	"uniIdRouter": {}
+}

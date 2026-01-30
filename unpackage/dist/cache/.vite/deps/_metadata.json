@@ -1,0 +1,15 @@
+{
+  "hash": "dfe4999a",
+  "configHash": "2883ecbd",
+  "lockfileHash": "340e9d05",
+  "browserHash": "f46f2cc9",
+  "optimized": {
+    "@iconify/vue": {
+      "src": "../../../../../node_modules/@iconify/vue/dist/iconify.mjs",
+      "file": "@iconify_vue.js",
+      "fileHash": "30b07419",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}
